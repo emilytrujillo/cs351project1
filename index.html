@@ -1,0 +1,46 @@
+<!-- Last edited by Dietrich Geisler 2025 -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<body onload="main()">
+    <!-- WebGL Utility Scripts -->
+    <script src="lib/webgl-utils.js"></script>
+    <script src="lib/webgl-debug.js"></script>
+    <script src="lib/cuon-utils-cs351.js"></script>
+    <script src="lib/cuon-algebra-cs351.js"></script>
+
+    <!-- Select a JavaScript file -->
+    <script src="project1starter.js"></script>
+
+    <!-- Setup the Canvas -->
+    <canvas id="canvas" width="400" height="400">
+        Please use a browser that supports "canvas"
+    </canvas>
+
+    <!-- Explanation of camera controls -->
+    <p>
+        Controls for camera movement: 
+        WASD forward/backward/left/right, R to go up, and F to go down
+    </p>
+
+    <!-- Radio buttons for rotation -->
+    <div>
+        <input type="radio" id="rotateX" name="rotation" value="X" />
+        <label for="rotateX">Rotate X</label>
+
+        <input type="radio" id="rotateY" name="rotation" value="Y" checked />
+        <label for="rotateY">Rotate Y</label>
+
+        <input type="radio" id="rotateZ" name="rotation" value="Z" />
+        <label for="rotateZ">Rotate Z</label>
+    </div>
+
+    <!-- Button to actually change rotation -->
+    <p>
+        <input type="button" onclick="updateRotation()" value="Select Rotation">
+    </p>
+
+</body>
+
+</html>
